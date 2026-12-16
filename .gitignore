@@ -6,3 +6,4 @@
 /matrix-rust-rtc/
 *.pkg.tar.*
 *.log
+aur_ci*
