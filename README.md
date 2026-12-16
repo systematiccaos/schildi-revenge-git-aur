@@ -12,7 +12,7 @@ release. For each new release it:
 4. refreshes the rolling `repo` release, which works as a pacman repository,
 5. commits the updated `PKGBUILD` and `.SRCINFO`,
 6. pushes `PKGBUILD` and `.SRCINFO` to the AUR package
-   [`schildichat-revenge`](https://aur.archlinux.org/packages/schildichat-revenge), but only after a successful build.
+   [`schildichat-revenge-alarm`](https://aur.archlinux.org/packages/schildichat-revenge-alarm), but only after a successful build.
 
 ### AUR publishing setup
 
@@ -42,14 +42,14 @@ Server = https://github.com/systematiccaos/schildi-revenge-git-aur/releases/down
 Then:
 
 ```sh
-sudo pacman -Sy schildichat-revenge
+sudo pacman -Sy schildichat-revenge-alarm
 ```
 
 ### Single package
 
-Download `schildichat-revenge-<version>-1-aarch64.pkg.tar.zst` from the
+Download `schildichat-revenge-alarm-<version>-1-aarch64.pkg.tar.zst` from the
 [releases](https://github.com/systematiccaos/schildi-revenge-git-aur/releases), then run
-`sudo pacman -U schildichat-revenge-*.pkg.tar.zst`.
+`sudo pacman -U schildichat-revenge-alarm-*.pkg.tar.zst`.
 
 ### Build locally on the Pi
 

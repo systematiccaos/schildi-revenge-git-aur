@@ -98,10 +98,10 @@ jobs:
         run: |
           set -euo pipefail
           gh release view "$TAG" >/dev/null 2>&1 || \
-            gh release create "$TAG" --title "schildichat-revenge $TAG (aarch64)" \
+            gh release create "$TAG" --title "schildichat-revenge-alarm $TAG (aarch64)" \
               --notes "Arch Linux ARM (aarch64 / Raspberry Pi) build of [$UPSTREAM $TAG](https://github.com/$UPSTREAM/releases/tag/$TAG).
 
-          Install: \`sudo pacman -U schildichat-revenge-*-aarch64.pkg.tar.zst\`"
+          Install: \`sudo pacman -U schildichat-revenge-alarm-*-aarch64.pkg.tar.zst\`"
           gh release upload "$TAG" out/*.pkg.tar.zst out/sha256sums.txt --clobber
 
       - name: Update rolling pacman repo release

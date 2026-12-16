@@ -1,10 +1,9 @@
-pkgbase = schildichat-revenge
+pkgbase = schildichat-revenge-alarm
 	pkgdesc = Keyboard-driven, multi-account Matrix client (SchildiChat Revenge) - release build
 	pkgver = 26.11.22
 	pkgrel = 1
 	url = https://github.com/SchildiChat/schildi-revenge
 	arch = aarch64
-	arch = x86_64
 	license = AGPL-3.0-only
 	license = Apache-2.0
 	makedepends = git
@@ -28,7 +27,9 @@ pkgbase = schildichat-revenge
 	depends = libxrender
 	depends = libxtst
 	depends = hicolor-icon-theme
+	provides = schildichat-revenge=26.11.22
 	provides = schildi-revenge=26.11.22
+	conflicts = schildichat-revenge
 	conflicts = schildichat-revenge-git
 	conflicts = schildichat-revenge-bin
 	conflicts = schildi-revenge
@@ -43,4 +44,4 @@ pkgbase = schildichat-revenge
 	sha256sums = SKIP
 	sha256sums = SKIP
 
-pkgname = schildichat-revenge
+pkgname = schildichat-revenge-alarm

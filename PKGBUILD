@@ -4,15 +4,15 @@
 # pkgver is bumped automatically by .github/workflows/build.yml for every upstream release.
 
 _pkgname=schildichat-revenge
-pkgname=schildichat-revenge
+pkgname=schildichat-revenge-alarm
 pkgver=26.11.22
 pkgrel=1
 pkgdesc="Keyboard-driven, multi-account Matrix client (SchildiChat Revenge) - release build"
-arch=('aarch64' 'x86_64')
+arch=('aarch64')
 url="https://github.com/SchildiChat/schildi-revenge"
 license=('AGPL-3.0-only' 'Apache-2.0')
-provides=("schildi-revenge=${pkgver}")
-conflicts=('schildichat-revenge-git' 'schildichat-revenge-bin' 'schildi-revenge' 'schildi-revenge-git')
+provides=("${_pkgname}=${pkgver}" "schildi-revenge=${pkgver}")
+conflicts=('schildichat-revenge' 'schildichat-revenge-git' 'schildichat-revenge-bin' 'schildi-revenge' 'schildi-revenge-git')
 depends=(
   'glibc' 'gcc-libs' 'zlib' 'alsa-lib' 'fontconfig' 'freetype2' 'libglvnd'
   'libx11' 'libxext' 'libxi' 'libxrender' 'libxtst' 'hicolor-icon-theme'
