@@ -1,0 +1,8 @@
+/src/
+/pkg/
+/out/
+/schildichat-revenge/
+/matrix-rust-sdk/
+/matrix-rust-rtc/
+*.pkg.tar.*
+*.log

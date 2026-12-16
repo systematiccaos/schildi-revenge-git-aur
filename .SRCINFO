@@ -1,0 +1,46 @@
+pkgbase = schildichat-revenge
+	pkgdesc = Keyboard-driven, multi-account Matrix client (SchildiChat Revenge) - release build
+	pkgver = 26.11.22
+	pkgrel = 1
+	url = https://github.com/SchildiChat/schildi-revenge
+	arch = aarch64
+	arch = x86_64
+	license = AGPL-3.0-only
+	license = Apache-2.0
+	makedepends = git
+	makedepends = cargo
+	makedepends = java-environment>=21
+	makedepends = clang
+	makedepends = cmake
+	makedepends = protobuf
+	makedepends = pkgconf
+	makedepends = openssl
+	depends = glibc
+	depends = gcc-libs
+	depends = zlib
+	depends = alsa-lib
+	depends = fontconfig
+	depends = freetype2
+	depends = libglvnd
+	depends = libx11
+	depends = libxext
+	depends = libxi
+	depends = libxrender
+	depends = libxtst
+	depends = hicolor-icon-theme
+	provides = schildi-revenge=26.11.22
+	conflicts = schildichat-revenge-git
+	conflicts = schildichat-revenge-bin
+	conflicts = schildi-revenge
+	conflicts = schildi-revenge-git
+	options = !lto
+	options = !debug
+	options = !strip
+	source = schildichat-revenge::git+https://github.com/SchildiChat/schildi-revenge.git#tag=v26.11.22
+	source = matrix-rust-sdk::git+https://github.com/SchildiChat/matrix-rust-sdk.git
+	source = matrix-rust-rtc::git+https://github.com/SchildiChat/matrix-rust-rtc.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = schildichat-revenge
